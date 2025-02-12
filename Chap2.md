@@ -1,0 +1,6 @@
+# 2. 기본문법익히기
+
+* [2.1 변수, 매개변수, 반환값에 타입을 붙이면 된다.](https://github.com/scorchedrice/my-type/blob/master/docs/2.%20%EA%B8%B0%EB%B3%B8%EB%AC%B8%EB%B2%95%EC%9D%B5%ED%9E%88%EA%B8%B0/2.1%20%EB%B3%80%EC%88%98%2C%20%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98%2C%20%EB%B0%98%ED%99%98%EA%B0%92%EC%97%90%20%ED%83%80%EC%9E%85%EC%9D%84%20%EB%B6%99%EC%9D%B4%EB%A9%B4%20%EB%90%9C%EB%8B%A4.md)
+* [2.2 타입 추론을 적극 활용하자.](https://github.com/scorchedrice/my-type/blob/master/docs/2.%20%EA%B8%B0%EB%B3%B8%EB%AC%B8%EB%B2%95%EC%9D%B5%ED%9E%88%EA%B8%B0/2.2%20%ED%83%80%EC%9E%85%20%EC%B6%94%EB%A1%A0%EC%9D%84%20%EC%A0%81%EA%B7%B9%20%ED%99%9C%EC%9A%A9%ED%95%98%EC%9E%90.md)
+* [2.3 값 자체가 타입인 리터럴 타입이 있다.](https://github.com/scorchedrice/my-type/blob/master/docs/2.%20%EA%B8%B0%EB%B3%B8%EB%AC%B8%EB%B2%95%EC%9D%B5%ED%9E%88%EA%B8%B0/2.3%20%EA%B0%92%20%EC%9E%90%EC%B2%B4%EA%B0%80%20%ED%83%80%EC%9E%85%EC%9D%B8%20%EB%A6%AC%ED%84%B0%EB%9F%B4%20%ED%83%80%EC%9E%85%EC%9D%B4%20%EC%9E%88%EB%8B%A4.md)
+* [2.4 배열 말고 튜플도 있다.](https://github.com/scorchedrice/my-type/blob/master/docs/2.%20%EA%B8%B0%EB%B3%B8%EB%AC%B8%EB%B2%95%EC%9D%B5%ED%9E%88%EA%B8%B0/2.4%20%EB%B0%B0%EC%97%B4%20%EB%A7%90%EA%B3%A0%20%ED%8A%9C%ED%94%8C%EB%8F%84%20%EC%9E%88%EB%8B%A4.md)
